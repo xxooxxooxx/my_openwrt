@@ -28,6 +28,7 @@
     "luci-i18n-vantage-zh-cn": "1.4.1-r1",
     "luci-i18n-vantage-zh-tw": "1.4.1-r1",
     "luci-theme-vantage": "1.4.1-r1",
+    "strongswan-mod-bypass-lan": "6.0.7-r1",
     "switch-lan-play": "0.2.3-r1",
     "vlmcsd": "1113-r1"
   }

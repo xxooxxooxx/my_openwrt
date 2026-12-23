@@ -265,6 +265,18 @@ Architecture: all
 Installed-Size: 523713
 Description: A console-style LuCI theme: icon rail with flyouts, breadcrumb, page tabs, Ctrl+K command palette, light and dark modes.
 
+Package: strongswan-mod-bypass-lan
+Version: 6.0.7-r1
+Depends: libc, strongswan
+Provides: strongswan-mod-bypass-lan-any
+Source: feeds/my_strongswan/strongswan
+License: GPL-2.0-or-later
+URL: http://www.strongswan.org/
+Maintainer: Philip Prindeville <philipp@redfish-solutions.com>, Noel Kuntze <noel.kuntze@thermi.consulting>
+Architecture: x86_64
+Installed-Size: 13106
+Description: StrongSwan LAN bypass support plugin
+
 Package: switch-lan-play
 Version: 0.2.3-r1
 Depends: libatomic1, libc, libpcap1, libpthread, libstdcpp6

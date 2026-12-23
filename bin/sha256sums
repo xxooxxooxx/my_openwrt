@@ -1,0 +1,12 @@
+d2651f7af1519824be57b6b18c7d6cb1a630c62a80e45a29d3499cef9e609f6f *openwrt-25.12.7-x86-64-generic-ext4-combined-efi.img.gz
+c9629b6ae6ff8627eaebe0b6319b8cf1be23395606a26c988a73f5a6a8fa5cf9 *openwrt-25.12.7-x86-64-generic-ext4-combined.img.gz
+d5e2a4783d14de08cd0eaa07d48e886717844553a72590818ac5137f76d1f14d *openwrt-25.12.7-x86-64-generic-ext4-rootfs.img.gz
+e8d544aff217850dfefda7eb653ea2840660d89cccabf36bf7100dc6bb98a487 *openwrt-25.12.7-x86-64-generic-kernel.bin
+2e284add48966307421ef7d92edc616bd50713f2f55f43cff5178b96ed75a0c5 *openwrt-25.12.7-x86-64-generic-rootfs.tar.gz
+6ecd560d1703f85063342d032caea1899a7123b6d99d5b4ecbea74cc5b77d323 *openwrt-25.12.7-x86-64-generic-squashfs-combined-efi.img.gz
+d975d58efda1b2d2f77f8e57c45c273cebaf659339c7253c3eb2240be6f95886 *openwrt-25.12.7-x86-64-generic-squashfs-combined.img.gz
+9ff49f9b309df958656ad2be030bdbc5de9fc128b3fad5eade76846671db6753 *openwrt-25.12.7-x86-64-generic-squashfs-rootfs.img.gz
+2e284add48966307421ef7d92edc616bd50713f2f55f43cff5178b96ed75a0c5 *openwrt-25.12.7-x86-64-generic-targz-rootfs.tar.gz
+9a9ae55c8f8240029dc9fb68e219804779227e57518019b91f09c6e3cc77f1d3 *openwrt-25.12.7-x86-64-generic.bom.cdx.json
+75bc3a3d0c19dd858e6cb859097ee8c77a8ef699b63529134e29cbc7fe195133 *openwrt-25.12.7-x86-64-generic.manifest
+a9d6dd622f9c42f3acfc20bc6d04165560f5ea6e5eafb83ee29311e32df67c47 *profiles.json
