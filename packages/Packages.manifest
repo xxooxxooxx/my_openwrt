@@ -1,0 +1,289 @@
+Package: luci-app-openclash
+Version: 0.48.002
+Depends: bash, ca-bundle, curl, dnsmasq-full, ip-full, kmod-tun, libc, ruby, ruby-yaml, unzip
+Provides: luci-app-openclash-any
+Source: feeds/openclash/luci-app-openclash
+Maintainer: vernesong
+Architecture: all
+Installed-Size: 23141204
+Description: A LuCI support for clash
+
+Package: luci-app-switch-lan-play
+Version: 0.0.3-r1
+Depends: libc, switch-lan-play
+Provides: luci-app-switch-lan-play-any
+Source: feeds/custom/package/luci-app-switch-lan-play
+Architecture: all
+Installed-Size: 2991
+Description: LuCI web-interface for Switch Lan Play Client
+
+Package: luci-app-vantage
+Version: 1.4.1-r1
+Depends: libc, luci-base, rpcd, rpcd-mod-iwinfo, rpcd-mod-ucode, ucode-mod-fs, ucode-mod-nl80211, ucode-mod-rtnl, ucode-mod-ubus, ucode-mod-uci
+Provides: luci-app-vantage-any
+Source: feeds/vantage/luci-app-vantage
+License: GPL-3.0-or-later
+URL: https://github.com/anothaDev/luci-theme-vantage
+Maintainer: anothaDev <10740588+anothaDev@users.noreply.github.com>
+Architecture: all
+Installed-Size: 696217
+Description: Live network dashboard (landing page under admin/dashboard): device, uplink, radios, SSIDs and stations with health and experience scores. Read-only except for station names and stations set not to warn about their signal, which are kept in /etc/config/vantage.
+
+Package: luci-app-vantage-aps
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage>=1.4.1, rpcd-mod-ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci, ucode-mod-uloop
+Provides: luci-app-vantage-aps-any
+Source: feeds/vantage/luci-app-vantage-aps
+License: GPL-3.0-or-later
+URL: https://github.com/anothaDev/luci-theme-vantage
+Maintainer: anothaDev <10740588+anothaDev@users.noreply.github.com>
+Architecture: all
+Installed-Size: 117841
+Description: Shows the network's other access points on the Vantage dashboard: each one is paired once, then the router reads its SSIDs, stations and wired hosts over SSH, with a key that can only run the access point's read-only report. Needs Dropbear (server on the access points, dbclient on the router).
+
+Package: luci-app-vantage-traffic
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage>=1.4.1, rpcd, ucode, ucode-mod-fs, ucode-mod-rtnl, ucode-mod-uci
+Provides: luci-app-vantage-traffic-any
+Source: feeds/vantage/luci-app-vantage-traffic
+License: GPL-3.0-or-later
+URL: https://github.com/anothaDev/luci-theme-vantage
+Maintainer: anothaDev <10740588+anothaDev@users.noreply.github.com>
+Architecture: all
+Installed-Size: 25072
+Description: Shows on the Vantage dashboard the traffic of devices that share a port of the router, counted from the router's connection tracking: traffic through the router, not between devices of one network. Changes nothing on the router. Experimental.
+
+Package: luci-i18n-vantage-aps-de
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage-aps
+Provides: luci-i18n-vantage-aps-de-any
+Source: feeds/vantage/luci-app-vantage-aps
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 10371
+Description: Translation for luci-app-vantage-aps - Deutsch (German)
+
+Package: luci-i18n-vantage-aps-fa
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage-aps
+Provides: luci-i18n-vantage-aps-fa-any
+Source: feeds/vantage/luci-app-vantage-aps
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 13642
+Description: Translation for luci-app-vantage-aps - Farsi (Persian)
+
+Package: luci-i18n-vantage-aps-ru
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage-aps
+Provides: luci-i18n-vantage-aps-ru-any
+Source: feeds/vantage/luci-app-vantage-aps
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 15303
+Description: Translation for luci-app-vantage-aps - Русский (Russian)
+
+Package: luci-i18n-vantage-aps-zh-cn
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage-aps
+Provides: luci-i18n-vantage-aps-zh-cn-any
+Source: feeds/vantage/luci-app-vantage-aps
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 8529
+Description: Translation for luci-app-vantage-aps - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-vantage-aps-zh-tw
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage-aps
+Provides: luci-i18n-vantage-aps-zh-tw-any
+Source: feeds/vantage/luci-app-vantage-aps
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 8602
+Description: Translation for luci-app-vantage-aps - 正體中文 (Traditional Chinese)
+
+Package: luci-i18n-vantage-de
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage
+Provides: luci-i18n-vantage-de-any
+Source: feeds/vantage/luci-app-vantage
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 34587
+Description: Translation for luci-app-vantage - Deutsch (German)
+
+Package: luci-i18n-vantage-fa
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage
+Provides: luci-i18n-vantage-fa-any
+Source: feeds/vantage/luci-app-vantage
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 44470
+Description: Translation for luci-app-vantage - Farsi (Persian)
+
+Package: luci-i18n-vantage-ru
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage
+Provides: luci-i18n-vantage-ru-any
+Source: feeds/vantage/luci-app-vantage
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 49879
+Description: Translation for luci-app-vantage - Русский (Russian)
+
+Package: luci-i18n-vantage-theme-de
+Version: 1.4.1-r1
+Depends: libc, luci-theme-vantage
+Provides: luci-i18n-vantage-theme-de-any
+Source: feeds/vantage/luci-theme-vantage
+License: GPL-3.0-or-later OFL-1.1
+Architecture: all
+Installed-Size: 9327
+Description: Translation for luci-theme-vantage - Deutsch (German)
+
+Package: luci-i18n-vantage-theme-fa
+Version: 1.4.1-r1
+Depends: libc, luci-theme-vantage
+Provides: luci-i18n-vantage-theme-fa-any
+Source: feeds/vantage/luci-theme-vantage
+License: GPL-3.0-or-later OFL-1.1
+Architecture: all
+Installed-Size: 12470
+Description: Translation for luci-theme-vantage - Farsi (Persian)
+
+Package: luci-i18n-vantage-theme-ru
+Version: 1.4.1-r1
+Depends: libc, luci-theme-vantage
+Provides: luci-i18n-vantage-theme-ru-any
+Source: feeds/vantage/luci-theme-vantage
+License: GPL-3.0-or-later OFL-1.1
+Architecture: all
+Installed-Size: 13519
+Description: Translation for luci-theme-vantage - Русский (Russian)
+
+Package: luci-i18n-vantage-theme-zh-cn
+Version: 1.4.1-r1
+Depends: libc, luci-theme-vantage
+Provides: luci-i18n-vantage-theme-zh-cn-any
+Source: feeds/vantage/luci-theme-vantage
+License: GPL-3.0-or-later OFL-1.1
+Architecture: all
+Installed-Size: 8533
+Description: Translation for luci-theme-vantage - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-vantage-theme-zh-tw
+Version: 1.4.1-r1
+Depends: libc, luci-theme-vantage
+Provides: luci-i18n-vantage-theme-zh-tw-any
+Source: feeds/vantage/luci-theme-vantage
+License: GPL-3.0-or-later OFL-1.1
+Architecture: all
+Installed-Size: 8862
+Description: Translation for luci-theme-vantage - 正體中文 (Traditional Chinese)
+
+Package: luci-i18n-vantage-traffic-de
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage-traffic
+Provides: luci-i18n-vantage-traffic-de-any
+Source: feeds/vantage/luci-app-vantage-traffic
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 571
+Description: Translation for luci-app-vantage-traffic - Deutsch (German)
+
+Package: luci-i18n-vantage-traffic-fa
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage-traffic
+Provides: luci-i18n-vantage-traffic-fa-any
+Source: feeds/vantage/luci-app-vantage-traffic
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 702
+Description: Translation for luci-app-vantage-traffic - Farsi (Persian)
+
+Package: luci-i18n-vantage-traffic-ru
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage-traffic
+Provides: luci-i18n-vantage-traffic-ru-any
+Source: feeds/vantage/luci-app-vantage-traffic
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 883
+Description: Translation for luci-app-vantage-traffic - Русский (Russian)
+
+Package: luci-i18n-vantage-traffic-zh-cn
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage-traffic
+Provides: luci-i18n-vantage-traffic-zh-cn-any
+Source: feeds/vantage/luci-app-vantage-traffic
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 589
+Description: Translation for luci-app-vantage-traffic - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-vantage-traffic-zh-tw
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage-traffic
+Provides: luci-i18n-vantage-traffic-zh-tw-any
+Source: feeds/vantage/luci-app-vantage-traffic
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 550
+Description: Translation for luci-app-vantage-traffic - 正體中文 (Traditional Chinese)
+
+Package: luci-i18n-vantage-zh-cn
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage
+Provides: luci-i18n-vantage-zh-cn-any
+Source: feeds/vantage/luci-app-vantage
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 30161
+Description: Translation for luci-app-vantage - 简体中文 (Simplified Chinese)
+
+Package: luci-i18n-vantage-zh-tw
+Version: 1.4.1-r1
+Depends: libc, luci-app-vantage
+Provides: luci-i18n-vantage-zh-tw-any
+Source: feeds/vantage/luci-app-vantage
+License: GPL-3.0-or-later
+Architecture: all
+Installed-Size: 33082
+Description: Translation for luci-app-vantage - 正體中文 (Traditional Chinese)
+
+Package: luci-theme-vantage
+Version: 1.4.1-r1
+Depends: libc, luci-base
+Provides: luci-theme-vantage-any
+Source: feeds/vantage/luci-theme-vantage
+License: GPL-3.0-or-later OFL-1.1
+URL: https://github.com/anothaDev/luci-theme-vantage
+Maintainer: anothaDev <10740588+anothaDev@users.noreply.github.com>
+Architecture: all
+Installed-Size: 523713
+Description: A console-style LuCI theme: icon rail with flyouts, breadcrumb, page tabs, Ctrl+K command palette, light and dark modes.
+
+Package: switch-lan-play
+Version: 0.2.3-r1
+Depends: libatomic1, libc, libpcap1, libpthread, libstdcpp6
+Provides: switch-lan-play-any
+Source: feeds/custom/package/switch-lan-play
+License: GPLv3
+Architecture: x86_64
+Installed-Size: 394876
+Description: Make you and your friends play games like in a LAN.
+
+Package: vlmcsd
+Version: 1113-r1
+Depends: libc, libpthread
+Provides: vlmcsd-any
+Source: feeds/custom/package/vlmcsd
+License: MIT
+URL: http://forums.mydigitallife.info/threads/50234
+Maintainer: HotBird64
+Architecture: x86_64
+Installed-Size: 106298
+Description: vlmcsd is a KMS Emulator in C.
+
